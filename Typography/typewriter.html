@@ -27,7 +27,7 @@
         white-space: nowrap;
         border-right: 0.15em solid rgb(27, 27, 25);
         width: 0;
-        animation: typing 3s steps(20) forwards;
+        animation: typing 3s steps(20) forwards, blink 0.7s infinite;
       }
       @keyframes typing {
         from {
@@ -35,6 +35,11 @@
         }
         to {
           width: 100%;
+        }
+      }
+      @keyframes blink {
+        50% {
+          border-color: transparent;
         }
       }
     </style>
