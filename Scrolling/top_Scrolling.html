@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grow Animation</title>
+  </head>
+  <body>
+    <style>
+      body,
+      html {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        height: 100%;
+      }
+
+      .main {
+        height: 100%;
+        width: 100%;
+        background-color: #000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .content {
+        width: 60%;
+        color: #fff;
+        text-align: center;
+
+        /* 🔥 Animation apply করা হলো */
+        animation: grow-progress 1.5s ease forwards;
+      }
+
+      @keyframes grow-progress {
+        from {
+          transform: scale(0);
+          opacity: 0;
+        }
+        to {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+    </style>
+
+    <div class="main">
+      <div class="content">
+        <p>
+          Hello Nadim 🚀 <br />
+          This content is growing smoothly!
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
